@@ -1,0 +1,7 @@
+# Raw data files (download from the source linked in README)
+*.csv
+*.parquet
+*.zip
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
